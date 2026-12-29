@@ -1,0 +1,6 @@
+{
+  "name": "Flash3050 EOD",
+  "description": "End of Day transaction ledger synced with Google Sheets, featuring fast data entry, printable customer receipts, and revenue dashboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
